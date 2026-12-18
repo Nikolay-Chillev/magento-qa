@@ -25,7 +25,7 @@ Every pull request that changes code runs the suite against a fresh store (docum
 
 ## What was found
 
-The [findings log](docs/findings.md) holds 19 findings: 10 in Magento itself, the rest in the Docker image, the store's configuration and the sample data. Four were reported to Magento ([#41429](https://github.com/magento/magento2/issues/41429), [#41431](https://github.com/magento/magento2/issues/41431), [#41461](https://github.com/magento/magento2/issues/41461), [#41512](https://github.com/magento/magento2/issues/41512)) and one case was added to an existing report ([#37886](https://github.com/magento/magento2/issues/37886)); Adobe confirmed the accessibility report, and other contributors have proposed fixes for three of them.
+The [findings log](docs/findings.md) holds 19 findings: 10 in Magento itself, the rest in the Docker image, the store's configuration and the sample data. Four were reported to Magento ([#41429](https://github.com/magento/magento2/issues/41429), [#41431](https://github.com/magento/magento2/issues/41431), [#41461](https://github.com/magento/magento2/issues/41461), [#41512](https://github.com/magento/magento2/issues/41512)) and one case was added to an existing report ([#37886](https://github.com/magento/magento2/issues/37886)); Adobe confirmed two of them, the stale header and the accessibility report, and other contributors have proposed fixes for all four.
 
 Out of scope: the admin panel UI, real payment providers, Magento's own unit and integration tests, and load testing ([test strategy](docs/test-strategy.md)).
 
