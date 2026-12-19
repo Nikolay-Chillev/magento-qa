@@ -1,7 +1,7 @@
 services:
   magento:
     # Tag for readability, digest so every run uses exactly the same image.
-    image: ghcr.io/controlaltdelete-nl/magento2-in-a-box/magento-project-community-edition:php84-fpm-magento2.4.9-sample-data@sha256:d44d18a27c26ef7f7d1c7c1b200c64339a286f45e189028d7077a937702fc81e
+    image: ghcr.io/controlaltdelete-nl/magento2-in-a-box/magento-project-community-edition:php84-fpm-magento2.4.9-sample-data@sha256:9517682ad7ca5a304c2cf44a99c00fe3f3f6072fa95d4ee4db1e5b938dca2d73
     container_name: magento
     ports:
       - "8080:80"
